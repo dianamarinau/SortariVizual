@@ -1,0 +1,9 @@
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\bin\Debug\SortariVizual.exe.config
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\bin\Debug\SortariVizual.exe
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\bin\Debug\SortariVizual.pdb
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\obj\Debug\SortariVizual.csproj.AssemblyReference.cache
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\obj\Debug\SortariVizual.Properties.Resources.resources
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\obj\Debug\SortariVizual.csproj.GenerateResource.cache
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\obj\Debug\SortariVizual.csproj.CoreCompileInputs.cache
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\obj\Debug\SortariVizual.exe
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\SortariVizual\SortariVizual\obj\Debug\SortariVizual.pdb

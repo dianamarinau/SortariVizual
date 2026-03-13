@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|c:\\users\\marin\\facultate_promotia_2024_2027\\algoritmi fundamentali\\algoritmi\\sortarivizual\\sortarivizual\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|solutionrelative:sortarivizual\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\sortarivizual\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|solutionrelative:sortarivizual\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\sortarivizual\\resources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|solutionrelative:sortarivizual\\resources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\sortarivizual\\colour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|solutionrelative:sortarivizual\\colour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\sortarivizual\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2ECC5BC7-4D30-487A-BBF0-1E043144B791}|SortariVizual\\SortariVizual.csproj|solutionrelative:sortarivizual\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Colour.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Colour.cs",
+              "RelativeDocumentMoniker": "SortariVizual\\Colour.cs",
+              "ToolTip": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Colour.cs",
+              "RelativeToolTip": "SortariVizual\\Colour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:02:56.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Resources.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Resources.cs",
+              "RelativeDocumentMoniker": "SortariVizual\\Resources.cs",
+              "ToolTip": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Resources.cs",
+              "RelativeToolTip": "SortariVizual\\Resources.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:04:06.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Engine.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Engine.cs",
+              "RelativeDocumentMoniker": "SortariVizual\\Engine.cs",
+              "ToolTip": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Engine.cs",
+              "RelativeToolTip": "SortariVizual\\Engine.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAG4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T12:57:42.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Form1.cs",
+              "RelativeDocumentMoniker": "SortariVizual\\Form1.cs",
+              "ToolTip": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Form1.cs",
+              "RelativeToolTip": "SortariVizual\\Form1.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:03:19.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Form1.cs",
+              "RelativeDocumentMoniker": "SortariVizual\\Form1.cs",
+              "ToolTip": "C:\\Users\\marin\\Facultate_Promotia_2024_2027\\Algoritmi Fundamentali\\Algoritmi\\SortariVizual\\SortariVizual\\Form1.cs [Design]",
+              "RelativeToolTip": "SortariVizual\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T12:57:16.965Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
